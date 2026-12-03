@@ -1,8 +1,2 @@
-# Local layer: machine-only content that never reaches GitHub (ADR 0002)
-local/
-
 node_modules/
 .DS_Store
-
-# Types the plugin runtime writes beside each plugin while it loads
-plugins/*/.claude-plugin/types/
