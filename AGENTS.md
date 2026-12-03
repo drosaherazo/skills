@@ -1,10 +1,12 @@
 # AGENTS.md
 
+This repo is `drosaherazo-skills`: agent skills with a strong frontend base (accessibility, internationalization, UI/UX), plus AI, backend-for-frontend, team coordination and forward-deployed engineering. The plan is the spec in issue #17; the vocabulary is in `GLOSSARY.md`.
+
 ## Agent skills
 
 ### Issue tracker
 
-Issues are tracked in GitHub Issues on `drosaherazo/claude-code-dotfiles`, through the `gh` CLI. See `docs/agents/issue-tracker.md`.
+Issues are tracked in GitHub Issues on `drosaherazo/skills`, through the `gh` CLI. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
